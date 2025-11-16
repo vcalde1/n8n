@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notion": {
+      "command": "node",
+      "args": ["/absolute/path/to/notion-mcp-server/index.js"],
+      "env": {
+        "NOTION_API_KEY": "secret_your_notion_integration_token_here"
+      }
+    }
+  }
+}

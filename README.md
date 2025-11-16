@@ -1,6 +1,55 @@
-# Notion API - Database Query with Filters
+# Notion MCP Server
 
-Simple code to query Notion database pages with filters for n8n automation.
+A Model Context Protocol (MCP) server that enables AI assistants like Claude to interact with your Notion databases. Query, filter, and analyze your Notion data using natural language.
+
+## Features
+
+- Query Notion databases with complex filters
+- Automatic pagination handling
+- Database discovery and schema inspection
+- Support for all Notion property types
+- Easy integration with Claude Desktop
+
+## Quick Start
+
+### 1. Installation
+
+```bash
+npm install
+```
+
+### 2. Configure with Claude Desktop
+
+See [MCP_SETUP.md](./MCP_SETUP.md) for detailed setup instructions.
+
+Quick config for `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "notion": {
+      "command": "node",
+      "args": ["/absolute/path/to/index.js"],
+      "env": {
+        "NOTION_API_KEY": "your_notion_api_key"
+      }
+    }
+  }
+}
+```
+
+### 3. Use with Claude
+
+Once configured, you can ask Claude to:
+- "List my Notion databases"
+- "Show me all active tasks from my Tasks database"
+- "Get the schema of my Projects database"
+
+---
+
+## Legacy: n8n Integration
+
+This repository also includes standalone code for n8n automation workflows.
 
 ## Quick Start for n8n
 
